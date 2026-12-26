@@ -18,4 +18,18 @@ page 37:
 > He discovered that much of what he had previously read had not stuck in his memory. It had all been sorted into what he could use, which was funneled into his work, and what he had no use for. Both types were forgotten as soon as they had passed through his hands and he had written his article, given his presentation or lecture or whatever he needed them for. Now he started to think again. He began storing information he had no use for. He started looking around without knowing what to do with what he saw. Collecting unusable pieces of the world. Like grit in the mind. It slowed things down. Now there were sounds when he roamed around in his thoughts. Before, it had been quiet and dark. He had been an owl: silent, efficient, and intent only on the prey he was about to catch.  
 > _Midway upon the journey of our life, I found myself within a forest of dark_, he said. When the day came to a standstill, it was as if he'd suddenly gained a foothold. Now he could hear the sounds of his own footsteps in the darkness.  
 
+Balle, S. (2026). _On the calculation of volume IV_. (S.H. Smith & J. Russell, Trans.). New Directions Publishing.  
+
+page 78:  
+> She had often listened in this way when traveling. Also to peolple's voices. When the conversation becomes a form of music, she said. When you don't interrupt or try to answer or contradict one another. When you don't use language to agree or disagree or reach solutions and conclusions, but simply listen to what is being said.  
+
+page 80:  
+> ... But Olga couldn't see the point of adopting new words if they didn't feel precise to everyone from the get-go, and that, she argued, would only be possible if the words were spacious enough. Created collectively, with room for everyone.  
+>  Could we not have a few words to choose from, I asked, so each of us could use the word we felt was most accurate, and then just hope to be understood to some degree? That the roominess could be more in our minds, and not necessarily in the words themselves.  
+
+page 104:  
+> The world is not a calm see where all you have to do is refrain from rocking a boat, she said. The world is a rocking boat, a ship in a storm, and when you're capsized, that's why. Because the world is a place that throws you overboard.  
+
+page 160:  
+> But I write that we are many in the house. That there are people everywhere. That I am not alone, that we are more and more, and that we talk and talk. That we borrow from one another's ideas and gestures, sorrow and enthusiasm, imagination and abstraction, all the circles, lines, and curious cross-connections of our minds. That we become entangled with one another, and though you might think you can see it, you scarcely know where one person ends and another begins.  
 

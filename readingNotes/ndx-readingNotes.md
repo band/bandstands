@@ -1,6 +1,6 @@
 # Files in readingNotes
 
-- [[Balle - on the calculation of volume]] *(11/24/2026, 8:36:15 AM)*
+- [[Balle - on the calculation of volume]] *(12/26/2026, 7:58:26 AM)*
 - [[SamuelHuntingtonsGreatIdeaWasTotallyWrong]] *(11/12/2026, 12:46:00 PM)*
 - [[Scott Anderson - King of Kings]] *(10/15/2026, 4:13:27 PM)*
 - [[Ian Shapiro - After The Fall]] *(10/9/2026, 4:46:01 PM)*
@@ -106,4 +106,4 @@
 - [[Tolstoy_1908_ALetterToAHindu]] *(4/2/2022, 11:03:25 AM)*
 - [[Donna Thompson - ancient dreams]] *(5/15/2021, 3:56:10 PM)*
 
-*This list contains 105 files and was last updated on 11/25/2026, 3:24:52 PM*
+*This list contains 105 files and was last updated on 12/26/2026, 7:58:29 AM*
