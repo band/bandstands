@@ -28,7 +28,7 @@ page 80:
 >  Could we not have a few words to choose from, I asked, so each of us could use the word we felt was most accurate, and then just hope to be understood to some degree? That the roominess could be more in our minds, and not necessarily in the words themselves.  
 
 page 104:  
-> The world is not a calm see where all you have to do is refrain from rocking a boat, she said. The world is a rocking boat, a ship in a storm, and when you're capsized, that's why. Because the world is a place that throws you overboard.  
+> The world is not a calm sea where all you have to do is refrain from rocking a boat, she said. The world is a rocking boat, a ship in a storm, and when you're capsized, that's why. Because the world is a place that throws you overboard.  
 
 page 160:  
 > But I write that we are many in the house. That there are people everywhere. That I am not alone, that we are more and more, and that we talk and talk. That we borrow from one another's ideas and gestures, sorrow and enthusiasm, imagination and abstraction, all the circles, lines, and curious cross-connections of our minds. That we become entangled with one another, and though you might think you can see it, you scarcely know where one person ends and another begins.  
